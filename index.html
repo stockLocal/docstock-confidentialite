@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocStock — Politique de confidentialité · Privacy policy · سياسة الخصوصية</title>
+<meta name="description" content="DocStock n'a pas de compte : vos données restent sur votre téléphone, sauf si vous choisissez de les partager ou de les copier. / DocStock has no account: your data stays on your phone unless you choose to share or copy it.">
+<style>
+  :root { color-scheme: light dark; --fg:#1b1b24; --muted:#5c5c6b; --bg:#fbfaff; --card:#fff; --line:#e3e0f3; --accent:#4b3fd6; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#f0eff8; --muted:#a9a8bd; --bg:#12121a; --card:#1b1b27; --line:#2e2e42; --accent:#a99bff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:1.7rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:28px 0 8px; }
+  p, li { color:var(--fg); }
+  .muted { color:var(--muted); font-size:.92rem; }
+  nav { display:flex; gap:8px; margin:16px 0 8px; flex-wrap:wrap; }
+  nav a { padding:8px 16px; border:1px solid var(--line); border-radius:999px; text-decoration:none; color:var(--accent); background:var(--card); font-weight:600; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:8px 22px 22px; margin-top:20px; }
+  ul { padding-inline-start:1.2rem; }
+  a { color:var(--accent); }
+  [dir="rtl"] { font-family: "Noto Sans Arabic", "Segoe UI", system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+  <h1>DocStock</h1>
+  <p class="muted">Version du 30 décembre 2026 · Dec 30, 2026 · ٣٠ ديسمبر ٢٠٢٦</p>
+  <nav aria-label="Language">
+    <a href="#fr">Français</a><a href="#en">English</a><a href="#ar">العربية</a>
+  </nav>
+
+  <section id="fr" lang="fr">
+    <h2>Politique de confidentialité</h2>
+    <p><strong>En une phrase : vos achats, documents et photos restent sur votre téléphone, et l'équipe de DocStock ne peut rien lire.</strong> L'application n'a ni compte, ni publicité, ni statistiques d'usage, ni rapport d'erreurs envoyé, ni suivi. Ce que vous y saisissez ne sort du téléphone que si vous choisissez de le partager ou de le copier. Le partage Famille à distance et le lien pour le réparateur passent par un relais (un serveur) qui ne manipule que du contenu chiffré.</p>
+    <h2>Ce que l'application stocke, et où</h2>
+    <ul>
+      <li>Vos produits, garanties, documents (factures, tickets, manuels), photos et notes sont enregistrés uniquement dans la mémoire de votre téléphone. La base de données est chiffrée ; vous pouvez en plus activer le « coffre renforcé » pour chiffrer les fichiers.</li>
+      <li>Les sauvegardes (.dsbackup) sont créées quand vous le demandez, et une copie automatique est faite chaque semaine dans la mémoire privée de l’application ; si vous avez choisi un dossier ou un compte Google Drive pour protéger vos données, une copie y est aussi écrite chaque semaine. Les dossiers de transfert (.docstock) sont créés seulement à votre demande. Une sauvegarde peut être chiffrée par un mot de passe que vous choisissez (recommandé). Les fichiers envoyés à un proche ne sont pas protégés par mot de passe : envoyez-les seulement à des personnes de confiance. Vous décidez où les enregistrer ou à qui les envoyer ; DocStock ne les envoie nulle part ailleurs.</li>
+      <li>La lecture de texte sur les photos et les PDF (OCR) se fait sur l'appareil. Aucune image n'est envoyée.</li>
+    </ul>
+    <h2>Ce qui n'est jamais fait</h2>
+    <ul>
+      <li>L’équipe de DocStock ne reçoit rien qu’elle puisse lire : son relais (Famille, lien pour le réparateur) ne manipule que du contenu chiffré, avec les seules données techniques décrites ci-dessous.</li>
+      <li>Aucune connexion réseau n'est nécessaire ; l'application fonctionne en mode avion (seuls le partage Famille à distance, le lien pour le réparateur et la copie Google Drive demandent Internet).</li>
+      <li>Aucun identifiant publicitaire, aucun SDK d'analyse ou de publicité.</li>
+    </ul>
+    <h2>Ce qui passe par internet</h2>
+    <ul>
+      <li><strong>Importer ma position</strong> (facultatif, sur votre demande) : la position est envoyée au service de géocodage du téléphone (Google ou Apple) pour trouver la ville et l'adresse d'un magasin.</li>
+      <li><strong>Lecture de texte, codes-barres et scanner de documents</strong> (Google ML Kit, sur Android) : vos images sont traitées sur le téléphone. L'outil envoie à Google des statistiques techniques (modèle et version du téléphone, identifiant d'installation, performances, codes d'erreur), chiffrées, pour le diagnostic.</li>
+      <li><strong>Mode d'emploi et rappels de produits</strong> (sur votre demande) : la marque et le modèle sont placés dans la recherche ouverte dans votre navigateur.</li>
+      <li><strong>Agenda</strong> (sur votre demande) : le titre et la date sont transmis à l'application d'agenda du téléphone, qui peut les synchroniser avec votre compte. DocStock ne lit pas votre agenda.</li>
+      <li><strong>Famille</strong> (facultatif, sur votre demande) : les produits que vous choisissez de partager, avec leurs documents partagés, sont envoyés à un autre téléphone, chiffrés de bout en bout, par le même Wi-Fi ou par Internet. Par Internet, ils passent par un relais hébergé chez Cloudflare : Cloudflare voit votre adresse IP, l’heure et la taille des échanges, mais ne peut pas lire le contenu. Ce partage en une fois n’est pas conservé par le relais.</li>
+      <li><strong>Lien pour le réparateur</strong> (facultatif, sur votre demande) : la fiche de panne et les pièces que vous avez choisies sont chiffrées sur votre téléphone, puis déposées chez Cloudflare pour 24 heures ou 7 jours. La clé est à la fin du lien, après le « # », et n'est pas envoyée au serveur : toute personne qui a le lien peut lire le contenu jusqu'à sa fin. Vous pouvez arrêter le lien à tout moment ; le serveur efface alors le contenu, et de lui-même à l'échéance. Cloudflare voit votre adresse IP, les dates et la taille, sans pouvoir lire le contenu. Uniquement pour limiter le nombre d’envois par jour, l’application envoie aussi un identifiant aléatoire de l’appareil, et le relais calcule une empreinte de votre adresse IP (l’adresse elle-même n’est pas enregistrée par le relais) ; les compteurs liés à cet identifiant et à cette empreinte sont effacés au plus tard 2 jours après. Après un arrêt, une trace sans contenu est gardée 1 heure. Le prix et l'adresse sont masqués par défaut, mais une photo de facture peut les montrer.</li>
+      <li><strong>Famille permanente</strong> (facultative, désactivée tant que vous ne la créez pas) : les produits que vous activez sont chiffrés sur votre téléphone puis déposés chez Cloudflare pour les membres de la famille. Chaque paquet est supprimé dès que tous l’ont reçu, et au plus tard après 30 jours. Le serveur garde des identifiants aléatoires, les noms chiffrés, les dates et les tailles ; une famille inutilisée pendant 180 jours est effacée. La clé reste sur les téléphones. Retirer un membre change la clé ; ce qu’il a déjà reçu reste sur son téléphone.</li>
+      <li><strong>Copie dans Google Drive</strong> (facultative, désactivée tant que vous ne choisissez pas un compte) : la copie est envoyée dans un dossier « DocStock » de votre propre Google Drive. L'application ne voit que les fichiers qu'elle a créés. Sans mot de passe, toute personne qui a accès à ce compte Google peut l'ouvrir ; vous pouvez en ajouter un.</li>
+      <li><strong>Liens</strong> : un site (par exemple l'assistance d'une marque) ne s'ouvre que sur votre demande, dans votre navigateur.</li>
+    </ul>
+    <h2>Autorisations demandées</h2>
+    <ul>
+      <li><strong>Position</strong> : seulement quand vous touchez « Importer ma position ».</li>
+      <li><strong>Appareil photo</strong> : scanner un document ou un code-barres, photographier un produit.</li>
+      <li><strong>Notifications</strong> : rappels de fin de garantie, de retour ou d'entretien, planifiés localement.</li>
+      <li><strong>Biométrie</strong> : déverrouillage facultatif de l'application.</li>
+      <li><strong>Démarrage du téléphone</strong> (Android) : replanifier les rappels après un redémarrage.</li>
+      <li><strong>Fichiers</strong> : seulement ceux que vous choisissez vous-même dans le sélecteur de fichiers du système.</li>
+      <li><strong>Techniques</strong>, sans question à l’écran : Internet et état du réseau (Famille, lien pour le réparateur, Drive), vibration, maintien en éveil et service au premier plan (déclarés par des composants Android que l’application utilise).</li>
+    </ul>
+    <h2>Vos droits et la suppression</h2>
+    <p>Vos données vous appartiennent et sont sur votre appareil : vous pouvez les exporter (sauvegarde, rapports PDF/CSV) et les supprimer à tout moment, depuis l'application ou en la désinstallant. Nous n’avons aucune copie lisible et ne pouvons donc ni les consulter ni les récupérer ; pensez à faire une sauvegarde.</p>
+    <h2>Enfants</h2>
+    <p>L'application ne demande aucune information personnelle et ne s'adresse pas spécifiquement aux enfants.</p>
+    <h2>Modifications</h2>
+    <p>Si cette politique change, la nouvelle version sera publiée à cette adresse avec sa date.</p>
+    <h2>Contact</h2>
+    <p><a href="mailto:stocklocal.ma.support@gmail.com">stocklocal.ma.support@gmail.com</a></p>
+  </section>
+
+  <section id="en" lang="en">
+    <h2>Privacy policy</h2>
+    <p><strong>In one sentence: your purchases, documents and photos stay on your phone, and the DocStock team can read none of it.</strong> The app has no account, no ads, no usage statistics, no error reports sent and no tracking. What you enter only leaves the phone if you choose to share or copy it. Remote Family sharing and the repairer link go through a relay (a server) that only handles encrypted content.</p>
+    <h2>What the app stores, and where</h2>
+    <ul>
+      <li>Your products, warranties, documents (receipts, invoices, manuals), photos and notes are saved only in your phone's storage. The database is encrypted; you can also turn on the "enhanced vault" to encrypt the files.</li>
+      <li>Backups (.dsbackup) are created when you ask, and an automatic copy is made every week in the app’s private storage; if you chose a folder or a Google Drive account to protect your data, a copy is also written there every week. Transfer folders (.docstock) are created only when you ask. A backup can be encrypted with a password you choose (recommended). Files sent to a relative are not password protected: only send them to people you trust. You decide where to save them or who receives them; DocStock sends them nowhere else.</li>
+      <li>Reading text from photos and PDFs (OCR) happens on the device. No image is uploaded.</li>
+    </ul>
+    <h2>What is never done</h2>
+    <ul>
+      <li>The DocStock team receives nothing it can read: its relay (Family, repairer link) only handles encrypted content, with only the technical data described below.</li>
+      <li>No network connection is needed; the app works in airplane mode (only remote Family sharing, the repairer link and the Google Drive copy need the internet).</li>
+      <li>No advertising identifier, no analytics or advertising SDK.</li>
+    </ul>
+    <h2>What goes over the internet</h2>
+    <ul>
+      <li><strong>Import my position</strong> (optional, on request): your position is sent to the phone's geocoding service (Google or Apple) to find a store's city and address.</li>
+      <li><strong>Text, barcode and document scanning</strong> (Google ML Kit, on Android): images are processed on the phone. The tool sends Google encrypted technical statistics (phone model and version, installation identifier, performance, error codes) for diagnostics.</li>
+      <li><strong>Manuals and product recalls</strong> (only when you ask): the brand and model are put into the search opened in your browser.</li>
+      <li><strong>Calendar</strong> (only when you ask): the title and date are handed to your phone's calendar app, which may sync them with your account. DocStock does not read your calendar.</li>
+      <li><strong>Family</strong> (optional, only when you ask): the products you choose to share, with their shared documents, are sent to another phone, end-to-end encrypted, over the same Wi-Fi or over the internet. Over the internet they pass through a relay hosted by Cloudflare: Cloudflare sees your IP address, time and size of the exchange, but cannot read the content. The relay does not keep this one-off transfer.</li>
+      <li><strong>Link for the repairer</strong> (optional, only when you ask): the fault sheet and the items you chose are encrypted on your phone, then left on Cloudflare for 24 hours or 7 days. The key is at the end of the link, after the “#”, and is not sent to the server: anyone who has the link can read the content until it ends. You can stop the link at any time; the server then erases the content, and does so by itself when it expires. Cloudflare sees your IP address, dates and size, but cannot read the content. Only to limit the number of uploads per day, the app also sends a random device identifier, and the relay computes a fingerprint of your IP address (the relay does not store the address itself); the counters tied to that identifier and fingerprint are erased within 2 days. After a link is stopped, a trace with no content is kept for 1 hour. Price and address are hidden by default, but a photo of the invoice may show them.</li>
+      <li><strong>Permanent family</strong> (optional, off until you create it): the products you turn on are encrypted on your phone and left on Cloudflare for the family members. Each packet is deleted once everyone has received it, and after 30 days at the latest. The server keeps random identifiers, encrypted names, dates and sizes; a family unused for 180 days is erased. The key stays on the phones. Removing a member changes the key; what they already received stays on their phone.</li>
+      <li><strong>Google Drive copy</strong> (optional, off until you pick an account): the copy is sent to a “DocStock” folder in your own Google Drive. The app only sees the files it created. Without a password, anyone with access to that Google account can open it; you can add one.</li>
+      <li><strong>Links</strong>: a website (for example a brand's support page) opens only when you ask, in your browser.</li>
+    </ul>
+    <h2>Permissions requested</h2>
+    <ul>
+      <li><strong>Location</strong>: only when you tap “Import my position”.</li>
+      <li><strong>Camera</strong>: scan a document or barcode, photograph a product.</li>
+      <li><strong>Notifications</strong>: warranty, return and maintenance reminders, scheduled locally.</li>
+      <li><strong>Biometrics</strong>: optional app unlock.</li>
+      <li><strong>Phone start-up</strong> (Android): reschedule reminders after a restart.</li>
+      <li><strong>Files</strong>: only those you pick yourself in the system file picker.</li>
+      <li><strong>Technical</strong>, with no prompt: Internet and network state (Family, repairer link, Drive), vibration, keep awake and foreground service (declared by Android components the app uses).</li>
+    </ul>
+    <h2>Your rights and deletion</h2>
+    <p>Your data belongs to you and lives on your device: you can export it (backup, PDF/CSV reports) and delete it at any time, from the app or by uninstalling it. We hold no readable copy, so we can neither read nor recover it; remember to make a backup.</p>
+    <h2>Children</h2>
+    <p>The app asks for no personal information and is not aimed specifically at children.</p>
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published at this address with its date.</p>
+    <h2>Contact</h2>
+    <p><a href="mailto:stocklocal.ma.support@gmail.com">stocklocal.ma.support@gmail.com</a></p>
+  </section>
+
+  <section id="ar" lang="ar" dir="rtl">
+    <h2>سياسة الخصوصية</h2>
+    <p><strong>في جملة واحدة: تبقى مشترياتك ومستنداتك وصورك على هاتفك، ولا يستطيع فريق DocStock قراءة أي شيء منها.</strong> ليس للتطبيق حساب ولا إعلانات ولا إحصاءات استخدام ولا تقارير أخطاء مرسلة ولا تتبّع. ولا يخرج ما تُدخله من الهاتف إلا إذا اخترت مشاركته أو نسخه. تمر مشاركة العائلة عن بُعد ورابط المُصلِّح عبر مُرحِّل (خادم) لا يتعامل إلا مع محتوى مشفّر.</p>
+    <h2>ما يخزّنه التطبيق وأين</h2>
+    <ul>
+      <li>منتجاتك وضماناتك ومستنداتك (فواتير وتذاكر وأدلة) وصورك وملاحظاتك تُحفظ فقط في ذاكرة هاتفك. قاعدة البيانات مشفّرة، ويمكنك تفعيل «الخزنة المعزّزة» لتشفير الملفات أيضًا.</li>
+      <li>النسخ الاحتياطية (.dsbackup) تُنشأ عند طلبك، وتُؤخذ نسخة تلقائية كل أسبوع في الذاكرة الخاصة بالتطبيق؛ وإذا اخترت مجلدًا أو حساب Google Drive لحماية بياناتك، تُكتب فيه نسخة كل أسبوع أيضًا. أما ملفات النقل (.docstock) فلا تُنشأ إلا عند طلبك. يمكن تشفير النسخة الاحتياطية بكلمة مرور تختارها (يُنصح بذلك). الملفات المرسلة إلى قريب غير محمية بكلمة مرور: أرسلها فقط لمن تثق به. أنت من يقرّر أين تحفظها ولمن ترسلها؛ لا يرسلها DocStock إلى أي جهة أخرى.</li>
+      <li>قراءة النص من الصور وملفات PDF (OCR) تتم على الجهاز. لا تُرسل أي صورة.</li>
+    </ul>
+    <h2>ما لا يحدث أبدًا</h2>
+    <ul>
+      <li>لا يتلقى فريق DocStock أي شيء يمكنه قراءته: مُرحِّله (العائلة ورابط المُصلِّح) لا يتعامل إلا مع محتوى مشفّر، مع البيانات التقنية المذكورة أدناه فقط.</li>
+      <li>لا حاجة إلى اتصال بالشبكة؛ يعمل التطبيق في وضع الطيران. (لا يحتاج إلى الإنترنت إلا المشاركة العائلية عن بُعد ورابط المُصلِّح والنسخ إلى Google Drive)</li>
+      <li>لا معرّف إعلاني ولا أي مكتبة تحليلات أو إعلانات.</li>
+    </ul>
+    <h2>ما يمر عبر الإنترنت</h2>
+    <ul>
+      <li><strong>استيراد موقعي</strong> (اختياري وبطلبك): يُرسل الموقع إلى خدمة تحديد العناوين في الهاتف (Google أو Apple) لإيجاد مدينة المتجر وعنوانه.</li>
+      <li><strong>قراءة النص والرموز الشريطية ومسح المستندات</strong> (Google ML Kit على أندرويد): تُعالَج الصور على الهاتف. ترسل الأداة إلى Google إحصاءات تقنية مشفّرة (طراز الهاتف وإصداره، معرّف التثبيت، الأداء، رموز الأخطاء) لأغراض التشخيص.</li>
+      <li><strong>دليل الاستعمال واستدعاء المنتجات</strong> (عند طلبك فقط): توضع العلامة التجارية والطراز في بحث يُفتح في متصفحك.</li>
+      <li><strong>التقويم</strong> (عند طلبك فقط): يُرسل العنوان والتاريخ إلى تطبيق التقويم في هاتفك، وقد يزامنهما مع حسابك. لا يقرأ DocStock تقويمك.</li>
+      <li><strong>العائلة</strong> (اختياري، عند طلبك فقط): تُرسل المنتجات التي تختار مشاركتها ومستنداتها المشتركة إلى هاتف آخر مشفّرة من طرف إلى طرف، عبر نفس الواي فاي أو عبر الإنترنت. وعبر الإنترنت تمر بمُرحِّل مستضاف لدى Cloudflare: يرى Cloudflare عنوان IP ووقت التبادل وحجمه، لكنه لا يستطيع قراءة المحتوى. ولا يحتفظ المُرحِّل بهذا الإرسال لمرة واحدة.</li>
+      <li><strong>رابط للمُصلِّح</strong> (اختياري، عند طلبك فقط): تُشفَّر في هاتفك ورقة العطل والقطع التي اخترتها، ثم تُترك لدى Cloudflare لمدة 24 ساعة أو 7 أيام. المفتاح في آخر الرابط بعد العلامة «#» ولا يُرسل إلى الخادم: من يملك الرابط يستطيع قراءة المحتوى إلى أن ينتهي. يمكنك إيقاف الرابط في أي وقت، فيمحو الخادم المحتوى، ويمحوه من تلقاء نفسه عند انتهاء المدة. يرى Cloudflare عنوان IP والتواريخ والحجم، دون أن يستطيع قراءة المحتوى. ولغرض واحد هو الحد من عدد عمليات الإرسال في اليوم، يرسل التطبيق أيضًا معرّفًا عشوائيًا للجهاز، ويحسب المُرحِّل بصمة لعنوان IP (لا يسجّل المُرحِّل العنوان نفسه)؛ وتُمحى العدّادات المرتبطة بهذا المعرّف وهذه البصمة خلال يومين على الأكثر. وبعد إيقاف رابط يُحتفظ بأثر بلا محتوى لمدة ساعة. السعر والعنوان مخفيان افتراضيًا، لكن صورة الفاتورة قد تُظهرهما.</li>
+      <li><strong>العائلة الدائمة</strong> (اختيارية، ومعطّلة حتى تنشئها): تُشفَّر المنتجات التي تفعّلها في هاتفك ثم تُترك لدى Cloudflare لأفراد العائلة. تُحذف كل حزمة فور استلام الجميع لها، وعلى الأكثر بعد 30 يومًا. يحتفظ الخادم بمعرّفات عشوائية وأسماء مشفّرة وتواريخ وأحجام، وتُمحى العائلة غير المستعملة لمدة 180 يومًا. يبقى المفتاح في الهواتف. إزالة عضو تغيّر المفتاح، وما استلمه سابقًا يبقى في هاتفه.</li>
+      <li><strong>النسخ إلى Google Drive</strong> (اختياري، ومعطّل حتى تختار حسابًا): تُرسل النسخة إلى مجلد «DocStock» في Google Drive الخاص بك. لا يرى التطبيق إلا الملفات التي أنشأها. دون كلمة مرور، يستطيع فتحها كل من يدخل إلى حساب Google هذا، ويمكنك إضافة كلمة مرور.</li>
+      <li><strong>الروابط</strong>: لا يُفتح موقع (مثل صفحة دعم علامة تجارية) إلا عند طلبك، في متصفحك.</li>
+    </ul>
+    <h2>الأذونات المطلوبة</h2>
+    <ul>
+      <li><strong>الموقع</strong>: فقط عند الضغط على «استيراد موقعي».</li>
+      <li><strong>الكاميرا</strong>: مسح مستند أو باركود وتصوير منتج.</li>
+      <li><strong>الإشعارات</strong>: تذكيرات انتهاء الضمان والإرجاع والصيانة، مجدولة محليًا.</li>
+      <li><strong>البصمة</strong>: فتح اختياري للتطبيق.</li>
+      <li><strong>تشغيل الهاتف</strong> (أندرويد): إعادة جدولة التذكيرات بعد إعادة التشغيل.</li>
+      <li><strong>الملفات</strong>: فقط ما تختاره بنفسك من أداة اختيار الملفات في النظام.</li>
+      <li><strong>أذونات تقنية</strong> دون أي سؤال: الإنترنت وحالة الشبكة (العائلة، رابط المُصلِّح، Drive)، الاهتزاز، إبقاء الجهاز مستيقظًا والخدمة في الواجهة (تصرّح بها مكوّنات أندرويد يستعملها التطبيق).</li>
+    </ul>
+    <h2>حقوقك والحذف</h2>
+    <p>بياناتك ملكك وهي على جهازك: يمكنك تصديرها (نسخة احتياطية، تقارير PDF/CSV) وحذفها في أي وقت من التطبيق أو بإلغاء تثبيته. لا نحتفظ بأي نسخة يمكن قراءتها، لذلك لا نستطيع الاطلاع عليها ولا استرجاعها؛ لا تنسَ أخذ نسخة احتياطية.</p>
+    <h2>الأطفال</h2>
+    <p>لا يطلب التطبيق أي معلومات شخصية ولا يستهدف الأطفال تحديدًا.</p>
+    <h2>التعديلات</h2>
+    <p>إذا تغيّرت هذه السياسة فستُنشر النسخة الجديدة على هذا العنوان مع تاريخها.</p>
+    <h2>التواصل</h2>
+    <p><a href="mailto:stocklocal.ma.support@gmail.com">stocklocal.ma.support@gmail.com</a></p>
+  </section>
+</main>
+</body>
+</html>
